@@ -1,36 +1,1521 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NasV · 隐私与支持</title><style>
-:root{color-scheme:light dark}body{margin:0;background:#f6f7f9;color:#18212b;font:17px/1.8 system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:44px 24px 72px}h1{font-size:40px;line-height:1.2}h2{margin-top:42px;font-size:25px}h3{font-size:19px;margin-top:28px}a{color:#126b96}nav{display:flex;gap:24px;flex-wrap:wrap}.muted{color:#596777}li{margin:8px 0}hr{border:0;border-top:1px solid #dce2e8;margin:40px 0}@media(prefers-color-scheme:dark){body{background:#101820;color:#e8eef4}a{color:#88d4f8}.muted{color:#abb8c5}hr{border-color:#334454}}
-</style></head><body><main>
-<nav><a href="#privacy">隐私政策</a><a href="#support">技术支持</a><a href="#english">English</a></nav>
-<h1>NasV</h1><p>本机与局域网 NAS 幻灯片放映。</p><p class="muted">iPhone、iPad、Apple TV 与 Apple 芯片 Mac 的本地优先放映器</p>
-<section id="privacy"><h2>隐私政策</h2><p class="muted">更新日期：2026 年 9 月 21 日</p>
-<h3>本机数据</h3><p>NasV 无需注册账号，不包含广告、跟踪或第三方分析服务。收藏、播放进度、NAS 地址和设置保存在设备的应用数据中，不发送到开发者服务器。</p>
-<h3>照片、文件与隐私锁</h3><p>仅在你选择系统相册或本机文件夹后，NasV 才读取授权范围内的照片和视频。为浏览和播放，NasV 可能在本机生成缩略图、播放缓存或保存你主动下载的离线副本，不会复制到开发者云端。若已授权的照片或视频仅存于 iCloud，系统照片服务可能从你的 iCloud 下载所需媒体。你可随时在系统设置中调整或撤销照片权限。若开启隐私锁，Face ID / Touch ID 仅用于本机解锁，生物识别数据由系统处理。</p>
-<h3>NAS</h3><p>连接 WebDAV 或 SMB 时，账号密码保存在系统钥匙串。视频和照片在你指定的服务器与本机之间传输，不经由开发者服务器中转。服务器不必限于局域网。请使用可信的 NAS 与安全连接。</p>
-<h3>缓存、离线与诊断</h3><p>缩略图、目录快照和你主动保存的离线副本留在本机应用容器。播放诊断日志只写在本机 Documents，不会上传。正式版设置不提供开发者诊断入口。</p>
-<h3>购买与恢复</h3><p>浏览和完整单文件播放免费。NasV Pro 解锁连续放映、NAS 批量扫描，以及支持设备的离线下载。包月与包年自动续期，永久解锁为一次购买；具体价格与确认信息以 App Store 为准。购买、付款与退款由 Apple 处理，开发者不获取你的付款卡资料。应用使用 StoreKit 验证购买权益；可通过“恢复购买”找回同一 Apple 账户的有效购买。Apple TV 不提供离线下载。</p><h3>保留与删除</h3><p>删除本应用会移除应用容器中的设置、缓存和离线副本。系统相册、本机文件夹、NAS 上的文件不会因此删除。钥匙串条目由系统管理。</p>
-<h3>开源解码</h3><p>部分 AV1 视频使用 VideoLAN dav1d（BSD 2-Clause）在设备本地解码，不会把媒体送到开发者服务器。</p>
-<h3>支持邮件</h3><p>若你主动联系技术支持，开发者仅使用你提供的邮箱和问题内容处理请求。你可以通过支持邮箱请求删除支持邮件中的个人信息，适用的法定保留义务除外。请勿发送私人视频、相册、密码或不必要的敏感信息。</p>
-<h3>政策变更</h3><p>如果未来功能改变数据处理方式，本页面和应用内说明会更新。</p></section>
-<section id="support"><h2>技术支持</h2><p><a href="mailto:01057@163.com">01057@163.com</a></p>
-<h3>看不到照片或视频</h3><p>检查系统设置中的照片权限，或重新选择本机文件夹。NAS 请确认局域网、地址、共享名、账号密码，并在应用内测试连接。</p>
-<h3>视频无法播放或一直缓冲</h3><p>部分容器或编码本机无法解码时，NasV 会提示无法播放或可重试。请改用常见的 MP4 / MOV，或把文件拷到本机后再试。邮件反馈时请附带格式、大致大小和提示原文，不要发送原片。</p>
-<h3>隐私锁打不开</h3><p>可改用数字密码。生物识别被系统锁定时，请先用设备密码解锁 iPhone 或 iPad。</p>
-<h3>反馈问题</h3><p>邮件中请提供设备型号、系统版本、NasV 版本、操作步骤及错误文字。无需提供私人媒体或登录密码。</p></section>
-<section id="english"><h2>Privacy Policy &amp; Support</h2><p class="muted">Updated: September 21, 2026</p>
-<p>NasV is a local-first slideshow player for photos and videos on iPhone, iPad, Apple TV and compatible Apple silicon Macs, including folders you choose and WebDAV / SMB NAS libraries. Browsing and complete single-file playback are free. NasV Pro unlocks continuous slideshows, NAS batch scanning, and offline downloads on supported devices. Monthly and yearly subscriptions renew automatically; lifetime access is a one-time purchase. Prices and purchase confirmation are provided by the App Store. No account, ads, tracking or third-party analytics are included. Favorites, playback progress, NAS addresses and preferences stay in the app's device storage and are not sent to developer servers.</p>
-<p>Photos access is limited to the scope you authorize. NasV may create local thumbnails, playback caches and offline copies you choose to download. For authorized media stored only in iCloud, the system Photos service may download the media from your iCloud account. Folders are accessed after you pick them in the system file picker. Face ID / Touch ID, if enabled, is used only to unlock the app on device. WebDAV / SMB credentials are stored in the system Keychain. Media transferred to or from the server you choose goes directly between your device and that server, and is not limited to a local network.</p>
-<p>Apple processes purchases, payments and refunds. The developer does not receive your payment card details. NasV verifies entitlements with StoreKit; use Restore Purchases with the same Apple account to restore eligible access. Offline downloads are not available on Apple TV.</p>
-<p>Deleting the app removes its container data; Keychain storage is managed by the operating system. Photos, local folders and NAS files are not automatically removed. Some AV1 videos are decoded on device with VideoLAN dav1d (BSD 2-Clause).</p>
-<p>If you email support, your email address and the information you choose to send are used to answer your request. Contact <a href="mailto:01057@163.com">01057@163.com</a> to request deletion of personal information in support correspondence, subject to legal retention obligations. Please include the device model, OS and app version, steps and error text, without private media or passwords.</p></section>
-<hr><p class="muted">© 2026 Hongyu Sun · NasV</p>
-<section id="open-source"><h2>开源软件与重新链接 / Open-source and relinking</h2>
-<p>NasV 的 Apple TV 版本使用 FFmpeg 8.0，遵循 LGPL 2.1 或后续版本。FFmpeg 的版权归其贡献者所有。应用随包提供许可证原文；以下提供对应源码、编译配置和 NasV 1.0 的重新链接对象文件。</p>
-<ul><li><a href="open-source/ffmpeg-8.0.tar.xz">FFmpeg 8.0 对应源码（11.4 MB）</a></li>
-<li><a href="open-source/nasv-tvos-1.0-relink.tar.gz">NasV 1.0 tvOS 重新链接材料（16.9 MB）</a></li>
-<li><a href="open-source/README.md">构建与重新链接说明 / Build and relinking instructions</a></li></ul>
-<p>源码 SHA-256：<code>b2751fccb6cc4c77708113cd78b561059b6fa904b24162fa0be2d60273d27b8e</code><br>重新链接包 SHA-256：<code>385bcb44c820be8a9ff0063badbbaf6967a89156869157a19667b178b84d5494</code></p>
-<p>NasV for Apple TV uses FFmpeg under LGPL 2.1 or later. The source archive and application object files above allow relinking a modified compatible FFmpeg library with NasV 1.0. The included README identifies the source revision, toolchain and verification limits. Modification for this purpose and reverse engineering to debug those modifications are permitted; applicable open-source license rights take precedence over conflicting application restrictions. Developer signing keys, user media and NAS credentials are not included.</p>
-<p>如无法下载，请联系技术支持获取对应材料。If a download is unavailable, contact support for the corresponding materials.</p></section>
-</main></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="NasV — 家里的照片和视频，直接从电脑或 NAS 打开看。Revisit your family photos and home videos directly from your NAS or shared folders over SMB &amp; WebDAV on iPhone, iPad, Apple TV, and Mac.">
+  <meta property="og:title" content="NasV · NAS 与电脑共享照片视频播放器 / NAS Photo &amp; Video Player">
+  <meta property="og:description" content="No media server, no account, no cloud upload. Stream photos and home videos directly from SMB, WebDAV, or shared Mac/PC folders on iPhone, iPad, Apple TV, and Mac.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wind0o.github.io/nasv/">
+  <title>NasV · 家里的照片和视频，直接从电脑或 NAS 打开看 | NAS Photo &amp; Video Player</title>
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var qLang = (params.get('lang') || '').toLowerCase();
+        var hash = window.location.hash;
+        var saved = '';
+        try { saved = localStorage.getItem('nasv_lang') || ''; } catch (e) {}
+        var lang = '';
+        if (qLang === 'en' || qLang === 'zh') {
+          lang = qLang;
+        } else if (hash === '#english') {
+          lang = 'en';
+        } else if (saved === 'en' || saved === 'zh') {
+          lang = saved;
+        } else {
+          var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+          lang = /^zh\b/i.test(nav) ? 'zh' : 'en';
+        }
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      /* Raw color palette tokens */
+      --bg-light: #f6f8fa;
+      --bg-dark: #0d131a;
+      --surface-light: #ffffff;
+      --surface-dark: #141d27;
+      --surface-subtle-light: #eef2f6;
+      --surface-subtle-dark: #1a2532;
+      --border-light: rgba(15, 23, 42, 0.10);
+      --border-dark: rgba(226, 236, 248, 0.12);
+      --border-strong-light: rgba(15, 23, 42, 0.18);
+      --border-strong-dark: rgba(226, 236, 248, 0.22);
+
+      --ink-light: #111827;
+      --ink-dark: #edf2f7;
+      --muted-light: #4b5563;
+      --muted-dark: #9fb0c2;
+      --soft-light: #6b7280;
+      --soft-dark: #7d90a5;
+
+      --accent-light: #0f6b96;
+      --accent-dark: #74ccf7;
+      --accent-hover-light: #0b567a;
+      --accent-hover-dark: #9adbfb;
+      --accent-ink-light: #ffffff;
+      --accent-ink-dark: #071923;
+      --accent-tint-light: rgba(15, 107, 150, 0.09);
+      --accent-tint-dark: rgba(116, 204, 247, 0.14);
+
+      --ok-light: #0f766e;
+      --ok-dark: #5eead4;
+      --warn-bg-light: #fffbeb;
+      --warn-bg-dark: rgba(245, 158, 11, 0.11);
+      --warn-border-light: rgba(217, 119, 6, 0.28);
+      --warn-border-dark: rgba(251, 191, 36, 0.30);
+      --warn-ink-light: #92400e;
+      --warn-ink-dark: #fcd34d;
+
+      --shadow-light: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.05);
+      --shadow-dark: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.32);
+
+      /* Semantic tokens (light default + media query fallback) */
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-subtle: var(--surface-subtle-light);
+      --border: var(--border-light);
+      --border-strong: var(--border-strong-light);
+      --ink: var(--ink-light);
+      --muted: var(--muted-light);
+      --soft: var(--soft-light);
+      --accent: var(--accent-light);
+      --accent-hover: var(--accent-hover-light);
+      --accent-ink: var(--accent-ink-light);
+      --accent-tint: var(--accent-tint-light);
+      --ok: var(--ok-light);
+      --warn-bg: var(--warn-bg-light);
+      --warn-border: var(--warn-border-light);
+      --warn-ink: var(--warn-ink-light);
+      --shadow: var(--shadow-light);
+
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --max-w: 1000px;
+
+      --tbl-free-label: "免费版 / Free";
+      --tbl-pro-label: "NasV Pro";
+
+      accent-color: var(--accent);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-subtle: var(--surface-subtle-dark);
+        --border: var(--border-dark);
+        --border-strong: var(--border-strong-dark);
+        --ink: var(--ink-dark);
+        --muted: var(--muted-dark);
+        --soft: var(--soft-dark);
+        --accent: var(--accent-dark);
+        --accent-hover: var(--accent-hover-dark);
+        --accent-ink: var(--accent-ink-dark);
+        --accent-tint: var(--accent-tint-dark);
+        --ok: var(--ok-dark);
+        --warn-bg: var(--warn-bg-dark);
+        --warn-border: var(--warn-border-dark);
+        --warn-ink: var(--warn-ink-dark);
+        --shadow: var(--shadow-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-subtle: light-dark(var(--surface-subtle-light), var(--surface-subtle-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+        --ink: light-dark(var(--ink-light), var(--ink-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --soft: light-dark(var(--soft-light), var(--soft-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-hover: light-dark(var(--accent-hover-light), var(--accent-hover-dark));
+        --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
+        --accent-tint: light-dark(var(--accent-tint-light), var(--accent-tint-dark));
+        --ok: light-dark(var(--ok-light), var(--ok-dark));
+        --warn-bg: light-dark(var(--warn-bg-light), var(--warn-bg-dark));
+        --warn-border: light-dark(var(--warn-border-light), var(--warn-border-dark));
+        --warn-ink: light-dark(var(--warn-ink-light), var(--warn-ink-dark));
+      }
+    }
+
+    html[data-lang="zh"] {
+      --tbl-free-label: "免费版";
+      --tbl-pro-label: "NasV Pro";
+    }
+
+    html[data-lang="en"] {
+      --tbl-free-label: "Free";
+      --tbl-pro-label: "NasV Pro";
+    }
+
+    html[data-lang="zh"] .i18n-en,
+    html[data-lang="en"] .i18n-zh {
+      display: none;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible,
+    [tabindex="0"]:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875em;
+      background: var(--surface-subtle);
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      word-break: break-all;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Main container */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px 88px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+
+    .hero-mark {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      margin: 0 auto 22px;
+      box-shadow: var(--shadow);
+      display: block;
+    }
+
+    .platform-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      margin: 0 auto 18px;
+      max-width: 19ch;
+      font-size: clamp(32px, 5.2vw, 52px);
+      line-height: 1.16;
+      letter-spacing: -0.03em;
+      font-weight: 750;
+      text-wrap: balance;
+    }
+
+    .hero-sub {
+      margin: 0 auto 30px;
+      max-width: 62ch;
+      font-size: clamp(16px, 2.1vw, 19px);
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .hero-meta {
+      margin: 0;
+      font-size: 13px;
+      color: var(--soft);
+    }
+
+    /* Sections */
+    .block {
+      margin-top: 56px;
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3.2vw, 32px);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 66ch;
+    }
+
+    /* 3 Scenario Cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (max-width: 820px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--accent-tint);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .mode-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .mode-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      color: var(--ink);
+    }
+
+    /* Responsive Comparison Table (Modern Web Guidance container-query pattern) */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 15px;
+    }
+
+    .compare-table caption {
+      text-align: left;
+      font-size: 13px;
+      color: var(--soft);
+      margin-bottom: 12px;
+    }
+
+    .compare-table thead th {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-strong);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    .compare-table thead th:not(:first-child),
+    .compare-table tbody td {
+      text-align: center;
+      width: 22%;
+    }
+
+    .compare-table tbody th {
+      text-align: left;
+      font-weight: 500;
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    .compare-table tbody td {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .compare-table tbody tr:last-child th,
+    .compare-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cell-yes {
+      color: var(--ok);
+      font-weight: 700;
+    }
+
+    .cell-note {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--soft);
+      margin-top: 2px;
+    }
+
+    @container (width < 580px) {
+      .compare-table,
+      .compare-table thead,
+      .compare-table tbody,
+      .compare-table tr,
+      .compare-table th,
+      .compare-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .compare-table thead {
+        display: none;
+      }
+
+      .compare-table tbody tr {
+        margin-bottom: 12px;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+      }
+
+      .compare-table tbody th {
+        background: var(--surface-subtle);
+        font-weight: 600;
+        padding: 10px 14px;
+      }
+
+      .compare-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        text-align: right;
+        padding: 10px 14px;
+      }
+
+      .compare-table tbody td::before {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--muted);
+        text-align: left;
+      }
+
+      .compare-table tbody td:nth-child(2)::before {
+        content: var(--tbl-free-label);
+      }
+
+      .compare-table tbody td:nth-child(3)::before {
+        content: var(--tbl-pro-label);
+      }
+    }
+
+    .price-bar {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--surface-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 20px;
+      font-size: 14px;
+    }
+
+    .price-figures {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .price-note {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .boundary-callout {
+      margin-top: 16px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+    }
+
+    .boundary-callout h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--warn-ink);
+    }
+
+    .boundary-callout ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .boundary-callout li + li {
+      margin-top: 6px;
+    }
+
+    /* Trust Grid */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 820px) {
+      .trust-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .trust-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+    }
+
+    .trust-item h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .trust-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Docs: 3 Steps + Troubleshooting */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 820px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--accent-tint);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .step-card p,
+    .step-card li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .step-card ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    .step-card li + li {
+      margin-top: 6px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 18px;
+      line-height: 1;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-body {
+      padding: 0 20px 18px;
+      font-size: 14px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-body p {
+      margin: 0;
+    }
+
+    .faq-body p + p {
+      margin-top: 8px;
+    }
+
+    /* Divider & Always-visible Legal / Support / Open-source Reference Area */
+    .legal-divider {
+      border: 0;
+      border-top: 1px solid var(--border-strong);
+      margin: 68px 0 40px;
+    }
+
+    .legal-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .legal-nav a {
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .legal-nav a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .legal-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 26px;
+      margin-bottom: 20px;
+    }
+
+    .legal-section h2 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .legal-section h3 {
+      margin: 22px 0 6px;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+
+    .legal-section p,
+    .legal-section li {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .legal-section p {
+      margin: 0 0 12px;
+    }
+
+    .legal-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-section ul {
+      margin: 10px 0 14px;
+      padding-left: 20px;
+    }
+
+    .legal-section li {
+      margin: 6px 0;
+    }
+
+    .muted {
+      color: var(--soft);
+      font-size: 14px;
+    }
+
+    .site-footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--soft);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 44px 0 32px;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .panel,
+      .legal-section {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="NasV Home">
+        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0f6b96"/>
+          <rect x="11" y="15" width="42" height="34" rx="7" stroke="#ffffff" stroke-width="3.5" opacity="0.92"/>
+          <path d="M27 25.5L39.5 32L27 38.5V25.5Z" fill="#ffffff"/>
+          <circle cx="20" cy="23" r="2.6" fill="#9adbfb"/>
+        </svg>
+        <span>NasV</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features"><span class="i18n-zh">核心场景</span><span class="i18n-en">Features</span></a>
+        <a href="#pricing"><span class="i18n-zh">免费与 Pro</span><span class="i18n-en">Free vs Pro</span></a>
+        <a href="#docs"><span class="i18n-zh">配置文档</span><span class="i18n-en">Docs</span></a>
+        <a href="#privacy"><span class="i18n-zh">隐私政策</span><span class="i18n-en">Privacy</span></a>
+        <a href="#support"><span class="i18n-zh">技术支持</span><span class="i18n-en">Support</span></a>
+        <a href="#open-source"><span class="i18n-zh">开源</span><span class="i18n-en">Open-source</span></a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <svg class="hero-mark" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="nasv-grad" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1783b5"/>
+            <stop offset="100%" stop-color="#0b4f73"/>
+          </linearGradient>
+        </defs>
+        <rect width="96" height="96" rx="24" fill="url(#nasv-grad)"/>
+        <rect x="17" y="23" width="62" height="50" rx="10" stroke="#ffffff" stroke-width="4.5" opacity="0.95"/>
+        <path d="M41 38L60 48L41 58V38Z" fill="#ffffff"/>
+        <circle cx="30" cy="34.5" r="3.8" fill="#9adbfb"/>
+      </svg>
+
+      <div class="platform-row" aria-label="Supported Apple platforms">
+        <span class="pill">iPhone</span>
+        <span class="pill">iPad</span>
+        <span class="pill">Apple TV</span>
+        <span class="pill">Mac</span>
+      </div>
+
+      <h1 id="hero-heading">
+        <span class="i18n-zh">家里的照片和视频，直接从电脑或 NAS 打开看</span>
+        <span class="i18n-en">Revisit your family photos and home videos directly from your NAS or shared folders</span>
+      </h1>
+
+      <p class="hero-sub">
+        <span class="i18n-zh">无需搭建 Plex、Jellyfin 等媒体服务器，不注册账号、不上传云端。原生 SMB / WebDAV 与局域网扫码直连，让存在硬盘和 NAS 里的珍贵影像回到手机、平板、电脑和客厅大屏。</span>
+        <span class="i18n-en">No Plex, Jellyfin, or media server to maintain. No accounts, no cloud uploads. Connect straight to SMB, WebDAV, or shared computer folders on your local network across Apple screens.</span>
+      </p>
+
+      <div class="cta-row">
+        <a
+          class="btn btn-primary"
+          data-appstore-cta
+          href="https://apps.apple.com/app/id6812900357?pt=128952929&amp;ct=site-home&amp;mt=8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.73-.89 1.22-2.12 1.09-3.32-1.05.04-2.32.7-3.07 1.58-.67.77-1.26 2.02-1.1 3.21 1.17.09 2.36-.59 3.08-1.47z"/>
+          </svg>
+          <span class="i18n-zh">App Store 下载</span>
+          <span class="i18n-en">Download on the App Store</span>
+        </a>
+        <a class="btn btn-secondary" href="#docs">
+          <span class="i18n-zh">快速配置文档</span>
+          <span class="i18n-en">Quick Docs</span>
+        </a>
+      </div>
+
+      <p class="hero-meta">
+        <span class="i18n-zh">线上版本：iPhone / iPad / Apple TV 2.0.2 · Mac 1.8.2 ｜ 浏览目录与完整播放单个文件免费，无广告</span>
+        <span class="i18n-en">Live versions: iPhone / iPad / Apple TV 2.0.2 · Mac 1.8.2 · Free browsing &amp; full single-file playback · No ads</span>
+      </p>
+    </section>
+
+    <!-- 3 Core Scenarios -->
+    <section class="block" id="features" aria-labelledby="features-heading">
+      <div class="section-head">
+        <span class="eyebrow"><span class="i18n-zh">核心场景</span><span class="i18n-en">Core Workflows</span></span>
+        <h2 id="features-heading">
+          <span class="i18n-zh">为「原始文件夹里的家庭影像」而设计</span>
+          <span class="i18n-en">Built for real folders of family photos and home clips</span>
+        </h2>
+        <p>
+          <span class="i18n-zh">电影有影院播放器，但自己拍的旅行照片、生活录像和素材目录，只需要一个克制、顺手、不折腾的直连工具。</span>
+          <span class="i18n-en">Keep your existing Year/Trip directory structure intact. Browse photos and videos side by side without indexing pipelines or transcoding servers.</span>
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/>
+              <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6"/>
+            </svg>
+          </div>
+          <h3>
+            <span class="i18n-zh">电脑 / Mac 文件夹直连与二维码共享</span>
+            <span class="i18n-en">Mac &amp; Computer Folders with QR Sharing</span>
+          </h3>
+          <p>
+            <span class="i18n-zh">在 Mac 上选定任意本地或移动硬盘文件夹，生成局域网二维码，iPhone / iPad 扫码即看；同样支持 macOS 与 Windows 系统自带 SMB 共享，不必拷文件、不占移动设备空间。</span>
+            <span class="i18n-en">Pick a local or external-drive folder on Mac, share a local-network QR code for iPhone or iPad to scan, or connect to standard macOS and Windows SMB shares—no file copying needed.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="6" rx="2"/>
+              <rect x="3" y="14" width="18" height="6" rx="2"/>
+              <circle cx="7" cy="7" r="1"/>
+              <circle cx="7" cy="17" r="1"/>
+            </svg>
+          </div>
+          <h3>
+            <span class="i18n-zh">NAS 免搭服务端（原生 SMB / WebDAV）</span>
+            <span class="i18n-en">No Server Required (Native SMB / WebDAV)</span>
+          </h3>
+          <p>
+            <span class="i18n-zh">不用装 Docker，也不用建库刮削。直接连接群晖 Synology、飞牛 fnOS、极空间、威联通、绿联、TrueNAS 等标准 SMB 或 WebDAV 共享，只读账号即可点对点读取原文件。</span>
+            <span class="i18n-en">Skip Docker containers and server databases. Connect directly to Synology, TrueNAS, UGREEN, QNAP, or any SMB/WebDAV share with a read-only user while keeping your original folders untouched.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 18v3M10 9l5 2.5L10 14V9z"/>
+            </svg>
+          </div>
+          <h3>
+            <span class="i18n-zh">四大回看模式，照片视频混播</span>
+            <span class="i18n-en">Four Viewing Modes for Photos &amp; Clips</span>
+          </h3>
+          <p>
+            <span class="i18n-zh">从客厅电视的沉浸轮播到旅途回忆与素材筛选，同一份资料库按场景切换观看方式，照片与视频自然衔接。</span>
+            <span class="i18n-en">Switch effortlessly between living-room ambience, chronological trip memories, footage review, and direct folder browsing.</span>
+          </p>
+          <div class="mode-tags">
+            <span class="mode-tag"><span class="i18n-zh">客厅相框</span><span class="i18n-en">Living Room Frame</span></span>
+            <span class="mode-tag"><span class="i18n-zh">旅行回放</span><span class="i18n-en">Travel Replay</span></span>
+            <span class="mode-tag"><span class="i18n-zh">剪辑师过片</span><span class="i18n-en">Editor Review</span></span>
+            <span class="mode-tag"><span class="i18n-zh">经典浏览</span><span class="i18n-en">Classic Browse</span></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Free vs Pro Transparent Boundary Table -->
+    <section class="block" id="pricing" aria-labelledby="pricing-heading">
+      <div class="section-head">
+        <span class="eyebrow"><span class="i18n-zh">透明边界</span><span class="i18n-en">Transparent Boundaries</span></span>
+        <h2 id="pricing-heading">
+          <span class="i18n-zh">免费版与 NasV Pro 对比</span>
+          <span class="i18n-en">Free vs. NasV Pro</span>
+        </h2>
+        <p>
+          <span class="i18n-zh">先用自己的 NAS 或电脑目录完整试播，确认好用再决定是否升级。没有试看时长套路，也没有广告。</span>
+          <span class="i18n-en">Test with your own NAS or shared folders first. Complete single-file playback is free with no time limits and no ads.</span>
+        </p>
+      </div>
+
+      <div class="panel">
+        <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="pricing-table-caption">
+          <table class="compare-table">
+            <caption id="pricing-table-caption">
+              <span class="i18n-zh">功能权益对照表（iPhone · iPad · Apple TV · Mac）</span>
+              <span class="i18n-en">Feature comparison across iPhone, iPad, Apple TV, and Mac</span>
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="i18n-zh">功能</span><span class="i18n-en">Capability</span></th>
+                <th scope="col"><span class="i18n-zh">免费版</span><span class="i18n-en">Free</span></th>
+                <th scope="col">NasV Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">添加来源（系统相册、本机文件夹、SMB、WebDAV）</span>
+                  <span class="i18n-en">Add sources (Photos library, Files, SMB, WebDAV)</span>
+                </th>
+                <td><span class="cell-yes">✓</span></td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">浏览原始目录、照片与视频列表</span>
+                  <span class="i18n-en">Browse folders, photos, and videos</span>
+                </th>
+                <td><span class="cell-yes">✓</span></td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">完整播放单个照片或视频（无时长限制）</span>
+                  <span class="i18n-en">Full playback of any single file (no time limit)</span>
+                </th>
+                <td><span class="cell-yes">✓</span></td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">连续自动放映（客厅相框、旅行回放轮播等）</span>
+                  <span class="i18n-en">Continuous slideshow (Living Room Frame, Travel Replay)</span>
+                </th>
+                <td>—</td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">NAS 多层子目录批量递归扫描</span>
+                  <span class="i18n-en">Recursive / batch NAS subfolder scanning</span>
+                </th>
+                <td>—</td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="i18n-zh">移动端离线下载（iPhone / iPad / Mac）</span>
+                  <span class="i18n-en">Offline downloads (iPhone, iPad, Mac)</span>
+                </th>
+                <td>—</td>
+                <td>
+                  <span class="cell-yes">✓</span>
+                  <span class="cell-note">
+                    <span class="i18n-zh">Apple TV 端不支持</span>
+                    <span class="i18n-en">Not available on Apple TV</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="price-bar">
+          <div class="price-figures">
+            <span class="i18n-zh">Pro 参考价：国区 ¥5/月 · ¥20/年 · ¥38 永久买断 ｜ 美区 $0.99/mo · $2.99/yr · $4.99 lifetime</span>
+            <span class="i18n-en">Pro Reference Pricing: US $0.99/mo · $2.99/yr · $4.99 lifetime (one-time) · CN ¥5/mo · ¥20/yr · ¥38 lifetime</span>
+          </div>
+          <div class="price-note">
+            <span class="i18n-zh">最终币种与价格以 App Store 实际显示为准；同一 Apple 账户可跨端恢复购买。</span>
+            <span class="i18n-en">App Store displays final local pricing. Restore Purchases works across devices on the same Apple Account.</span>
+          </div>
+        </div>
+
+        <div class="boundary-callout" role="note">
+          <h3>
+            <span class="i18n-zh">诚实说明两条平台边界</span>
+            <span class="i18n-en">Two platform limits to know up front</span>
+          </h3>
+          <ul>
+            <li>
+              <span class="i18n-zh"><strong>tvOS 客厅相框为 App 内模式（非系统屏保）：</strong>tvOS 系统不允许第三方 App 替换 Apple TV 内置屏保，因此「客厅相框」是打开 NasV 后进入的专属模式。</span>
+              <span class="i18n-en"><strong>Living Room Frame is an in-app mode, not a system screensaver:</strong> tvOS does not allow third-party apps to replace Apple TV's built-in screensaver. You open NasV to enter Living Room Frame.</span>
+            </li>
+            <li>
+              <span class="i18n-zh"><strong>Apple TV 端无离线下载：</strong>离线副本保存仅支持 iPhone、iPad 与 Mac；Apple TV 端直接串流局域网或已授权来源，不提供本地离线缓存。</span>
+              <span class="i18n-en"><strong>No offline downloads on Apple TV:</strong> Offline downloads are supported on iPhone, iPad, and Mac only; Apple TV streams directly from your shares or library.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Local-First Trust Card -->
+    <section class="block" id="trust" aria-labelledby="trust-heading">
+      <div class="section-head">
+        <span class="eyebrow"><span class="i18n-zh">隐私与本地优先</span><span class="i18n-en">Privacy &amp; Local-First</span></span>
+        <h2 id="trust-heading">
+          <span class="i18n-zh">你的家庭影像，只留在你自己的设备与硬盘里</span>
+          <span class="i18n-en">Your family archive stays strictly on your own hardware</span>
+        </h2>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3><span class="i18n-zh">零账号注册</span><span class="i18n-en">Zero Accounts</span></h3>
+          <p>
+            <span class="i18n-zh">无需创建 NasV 账号，不绑定手机号或邮箱，安装后即刻连接本地与局域网来源。</span>
+            <span class="i18n-en">No NasV sign-up, no login wall, and no cloud profile required to use any feature.</span>
+          </p>
+        </div>
+        <div class="trust-item">
+          <h3><span class="i18n-zh">无开发者服务器中转</span><span class="i18n-en">No Relay Servers</span></h3>
+          <p>
+            <span class="i18n-zh">照片和视频只在你指定的 NAS / 电脑与设备间直连传输，不经过任何开发者服务器。</span>
+            <span class="i18n-en">Media transfers directly between your device and the NAS or folder you choose—never through developer servers.</span>
+          </p>
+        </div>
+        <div class="trust-item">
+          <h3><span class="i18n-zh">系统 Keychain 存凭据</span><span class="i18n-en">System Keychain</span></h3>
+          <p>
+            <span class="i18n-zh">SMB 与 WebDAV 账号密码仅保存在 Apple 系统钥匙串中，收藏与设置留在本机容器。</span>
+            <span class="i18n-en">SMB and WebDAV credentials are stored in Apple's system Keychain; preferences stay in local app storage.</span>
+          </p>
+        </div>
+        <div class="trust-item">
+          <h3><span class="i18n-zh">App Store「不收集数据」</span><span class="i18n-en">Data Not Collected</span></h3>
+          <p>
+            <span class="i18n-zh">无广告、无第三方分析或跟踪 SDK，隐私政策公开透明并随页面长期可查。</span>
+            <span class="i18n-en">App Store privacy label: Data Not Collected. No ads, no tracking, and no third-party analytics SDKs.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- #docs Quick Start & Troubleshooting -->
+    <section class="block" id="docs" aria-labelledby="docs-heading">
+      <div class="section-head">
+        <span class="eyebrow"><span class="i18n-zh">快速配置文档</span><span class="i18n-en">Quick Start &amp; Docs</span></span>
+        <h2 id="docs-heading">
+          <span class="i18n-zh">3 步完成直连与常见问题排错</span>
+          <span class="i18n-en">3-step setup guide &amp; connection troubleshooting</span>
+        </h2>
+        <p>
+          <span class="i18n-zh">只需启用设备或 NAS 原生共享协议即可开始，不需要在服务端部署额外组件。</span>
+          <span class="i18n-en">Use your NAS or computer's built-in file sharing—no companion server installation needed.</span>
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3><span class="i18n-zh">准备 SMB / WebDAV 或电脑共享</span><span class="i18n-en">Enable SMB, WebDAV, or Folder Sharing</span></h3>
+          <ul>
+            <li>
+              <span class="i18n-zh"><strong>NAS（群晖 / 飞牛 / 极空间 / TrueNAS）：</strong>开启 SMB（推荐 SMB2/3）或 WebDAV，建议为浏览创建独立<strong>只读账号</strong>，记下局域网 IP / 主机名与共享目录名。</span>
+              <span class="i18n-en"><strong>NAS (Synology / TrueNAS / UGREEN / QNAP):</strong> Enable SMB (SMB2/3 recommended) or WebDAV, grant a local user at least <strong>read-only</strong> permission, and note the hostname/IP and share name.</span>
+            </li>
+            <li>
+              <span class="i18n-zh"><strong>Mac：</strong>系统设置 → 通用 → 共享 → 文件共享，添加目标文件夹并在「选项」中勾选 SMB 共享账户；也可在 Mac 版 NasV 内直接生成二维码。</span>
+              <span class="i18n-en"><strong>Mac:</strong> System Settings → General → Sharing → File Sharing, add your folder, and enable SMB for your account under Options—or generate a QR code in NasV for Mac.</span>
+            </li>
+            <li>
+              <span class="i18n-zh"><strong>Windows：</strong>右键文件夹 → 属性 → 共享 → 高级共享，勾选共享并赋予读取权限，连接时使用系统账户密码。</span>
+              <span class="i18n-en"><strong>Windows:</strong> Folder Properties → Sharing → Advanced Sharing, share with read access, and use your Windows account password (not PIN).</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3><span class="i18n-zh">在 NasV 添加来源并测试连接</span><span class="i18n-en">Add Source &amp; Test Connection</span></h3>
+          <p>
+            <span class="i18n-zh">确保播放设备与 NAS/电脑处于同一局域网（或可直达的加密内网）。在 NasV 中选择「添加来源」→ SMB / WebDAV，或直接扫描 Mac 版生成的局域网二维码；填写地址、共享名和账号密码（存入系统 Keychain），点击测试连接即可看到目录。</span>
+            <span class="i18n-en">Ensure your Apple device can reach the host on your LAN (or private VPN). In NasV, add an SMB or WebDAV source—or scan a Mac QR code—enter the address, share name, and credentials (saved in Keychain), and tap Test Connection.</span>
+          </p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3><span class="i18n-zh">免费试播并选择观看模式</span><span class="i18n-en">Verify Playback &amp; Pick a Mode</span></h3>
+          <p>
+            <span class="i18n-zh">进入目录后可直接免费完整播放单个视频或查看原图，先验证局域网码率与视频编码兼容性。需要电视客厅相框轮播、旅行回放连续放映、NAS 多层子目录递归扫描或移动端离线缓存时，再按需解锁 Pro。</span>
+            <span class="i18n-en">Browse directories and play any single photo or video in full for free to verify bandwidth and codec support. Unlock Pro only if you want continuous slideshows, recursive NAS subfolder scanning, or mobile/Mac offline downloads.</span>
+          </p>
+        </article>
+      </div>
+
+      <h3 style="margin: 0 0 12px; font-size: 17px;">
+        <span class="i18n-zh">4 类常见连接问题自查</span>
+        <span class="i18n-en">4 common connection checks</span>
+      </h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span class="i18n-zh">1. 局域网搜不到设备或提示连接被拒绝（本地网络权限）</span>
+            <span class="i18n-en">1. Host unreachable or connection refused (Local Network permission)</span>
+          </summary>
+          <div class="faq-body">
+            <p class="i18n-zh">在 iPhone / iPad 上打开「系统设置 → 隐私与安全性 → 本地网络」，确认 <strong>NasV</strong> 已授权。同时检查设备与 NAS / 电脑是否连在同一路由器网段（未开启访客 Wi-Fi 或 AP 隔离），以及主机防火墙是否放行 SMB 445 端口或 WebDAV 端口。</p>
+            <p class="i18n-en">On iPhone or iPad, open <strong>Settings → Privacy &amp; Security → Local Network</strong> and ensure <strong>NasV</strong> is enabled. Verify both devices are on the same subnet (not guest Wi-Fi with client isolation) and that your host firewall allows SMB port 445 or your WebDAV port.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="i18n-zh">2. Windows 共享提示密码错误（请勿使用 Windows Hello PIN）</span>
+            <span class="i18n-en">2. Windows SMB login fails (use account password, not Windows PIN)</span>
+          </summary>
+          <div class="faq-body">
+            <p class="i18n-zh">Windows 的 4/6 位锁屏 PIN 码无法用于 SMB 网络认证。请使用 Windows 账户的<strong>实际账户密码</strong>（或新建一个专用于局域网只读共享的本地账户）。若平时使用 Microsoft 账户登录，用户名一般为完整邮箱或命令 <code>whoami</code> 输出的本地用户名。</p>
+            <p class="i18n-en">A Windows Hello PIN cannot authenticate over SMB. Use your actual Windows account password (or create a dedicated local read-only user for sharing). For Microsoft-account logins, the username is usually your email address or the local name returned by <code>whoami</code>.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="i18n-zh">3. 连上了但看不到文件夹或打不开子目录（只读权限检查）</span>
+            <span class="i18n-en">3. Connected, but folders are empty or inaccessible (read-only permissions)</span>
+          </summary>
+          <div class="faq-body">
+            <p class="i18n-zh">请确认登录账号对目标共享目录及其所有子目录至少具备<strong>只读（Read）</strong>权限。在群晖 DSM、TrueNAS 等 NAS 系统中，请同时核对「用户对共享文件夹的权限」与「SMB / WebDAV 应用访问权限」，并检查共享名大小写是否一致。</p>
+            <p class="i18n-en">Confirm your account has at least <strong>Read</strong> permission on the share and its subfolders. On Synology DSM, TrueNAS, or similar systems, verify both shared-folder ACLs and protocol access permissions (SMB/WebDAV), plus exact share-name spelling.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="i18n-zh">4. 电脑锁屏或一段时间后播放中断（主机保持唤醒）</span>
+            <span class="i18n-en">4. Connection drops after a few minutes (keep host computer awake)</span>
+          </summary>
+          <div class="faq-body">
+            <p class="i18n-zh">当 Mac 或 Windows 笔记本进入睡眠状态时，系统会暂停 SMB 文件共享服务。使用电脑直连看片时，请保持主机通电唤醒（Mac 可在电池/能源设置中开启「网络访问时唤醒」）；如果每天在客厅电视长时间开相框，建议改用 24 小时在线的 NAS。</p>
+            <p class="i18n-en">When a Mac or Windows PC enters sleep mode, SMB file sharing pauses and active streams disconnect. Keep the host awake while viewing (or enable Wake for network access on Mac); for all-day Living Room Frame sessions, an always-on NAS is recommended.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Always-visible Legal, Privacy, Support & Open-source sections (all legacy anchors preserved verbatim) -->
+    <hr class="legal-divider">
+
+    <nav class="legal-nav" aria-label="Legal, support, and open-source sections">
+      <a href="#privacy">隐私政策 (#privacy)</a>
+      <a href="#support">技术支持 (#support)</a>
+      <a href="#english">English Privacy &amp; Support (#english)</a>
+      <a href="#open-source">开源软件与重新链接 (#open-source)</a>
+    </nav>
+
+    <section class="legal-section" id="privacy">
+      <h2>隐私政策</h2>
+      <p class="muted">更新日期：2026 年 9 月 21 日</p>
+      <h3>本机数据</h3>
+      <p>NasV 无需注册账号，不包含广告、跟踪或第三方分析服务。收藏、播放进度、NAS 地址和设置保存在设备的应用数据中，不发送到开发者服务器。</p>
+      <h3>照片、文件与隐私锁</h3>
+      <p>仅在你选择系统相册或本机文件夹后，NasV 才读取授权范围内的照片和视频。为浏览和播放，NasV 可能在本机生成缩略图、播放缓存或保存你主动下载的离线副本，不会复制到开发者云端。若已授权的照片或视频仅存于 iCloud，系统照片服务可能从你的 iCloud 下载所需媒体。你可随时在系统设置中调整或撤销照片权限。若开启隐私锁，Face ID / Touch ID 仅用于本机解锁，生物识别数据由系统处理。</p>
+      <h3>NAS</h3>
+      <p>连接 WebDAV 或 SMB 时，账号密码保存在系统钥匙串。视频和照片在你指定的服务器与本机之间传输，不经由开发者服务器中转。服务器不必限于局域网。请使用可信的 NAS 与安全连接。</p>
+      <h3>缓存、离线与诊断</h3>
+      <p>缩略图、目录快照和你主动保存的离线副本留在本机应用容器。播放诊断日志只写在本机 Documents，不会上传。正式版设置不提供开发者诊断入口。</p>
+      <h3>购买与恢复</h3>
+      <p>浏览和完整单文件播放免费。NasV Pro 解锁连续放映、NAS 批量扫描，以及支持设备的离线下载。包月与包年自动续期，永久解锁为一次购买；具体价格与确认信息以 App Store 为准。购买、付款与退款由 Apple 处理，开发者不获取你的付款卡资料。应用使用 StoreKit 验证购买权益；可通过“恢复购买”找回同一 Apple 账户的有效购买。Apple TV 不提供离线下载。</p>
+      <h3>保留与删除</h3>
+      <p>删除本应用会移除应用容器中的设置、缓存和离线副本。系统相册、本机文件夹、NAS 上的文件不会因此删除。钥匙串条目由系统管理。</p>
+      <h3>开源解码</h3>
+      <p>部分 AV1 视频使用 VideoLAN dav1d（BSD 2-Clause）在设备本地解码，不会把媒体送到开发者服务器。</p>
+      <h3>支持邮件</h3>
+      <p>若你主动联系技术支持，开发者仅使用你提供的邮箱和问题内容处理请求。你可以通过支持邮箱请求删除支持邮件中的个人信息，适用的法定保留义务除外。请勿发送私人视频、相册、密码或不必要的敏感信息。</p>
+      <h3>政策变更</h3>
+      <p>如果未来功能改变数据处理方式，本页面和应用内说明会更新。</p>
+    </section>
+
+    <section class="legal-section" id="support">
+      <h2>技术支持</h2>
+      <p><a href="mailto:01057@163.com">01057@163.com</a></p>
+      <h3>看不到照片或视频</h3>
+      <p>检查系统设置中的照片权限，或重新选择本机文件夹。NAS 请确认局域网、地址、共享名、账号密码，并在应用内测试连接。</p>
+      <h3>视频无法播放或一直缓冲</h3>
+      <p>部分容器或编码本机无法解码时，NasV 会提示无法播放或可重试。请改用常见的 MP4 / MOV，或把文件拷到本机后再试。邮件反馈时请附带格式、大致大小和提示原文，不要发送原片。</p>
+      <h3>隐私锁打不开</h3>
+      <p>可改用数字密码。生物识别被系统锁定时，请先用设备密码解锁 iPhone 或 iPad。</p>
+      <h3>反馈问题</h3>
+      <p>邮件中请提供设备型号、系统版本、NasV 版本、操作步骤及错误文字。无需提供私人媒体或登录密码。</p>
+    </section>
+
+    <section class="legal-section" id="english">
+      <h2>Privacy Policy &amp; Support</h2>
+      <p class="muted">Updated: September 21, 2026</p>
+      <p>NasV is a local-first slideshow player for photos and videos on iPhone, iPad, Apple TV and compatible Apple silicon Macs, including folders you choose and WebDAV / SMB NAS libraries. Browsing and complete single-file playback are free. NasV Pro unlocks continuous slideshows, NAS batch scanning, and offline downloads on supported devices. Monthly and yearly subscriptions renew automatically; lifetime access is a one-time purchase. Prices and purchase confirmation are provided by the App Store. No account, ads, tracking or third-party analytics are included. Favorites, playback progress, NAS addresses and preferences stay in the app's device storage and are not sent to developer servers.</p>
+      <p>Photos access is limited to the scope you authorize. NasV may create local thumbnails, playback caches and offline copies you choose to download. For authorized media stored only in iCloud, the system Photos service may download the media from your iCloud account. Folders are accessed after you pick them in the system file picker. Face ID / Touch ID, if enabled, is used only to unlock the app on device. WebDAV / SMB credentials are stored in the system Keychain. Media transferred to or from the server you choose goes directly between your device and that server, and is not limited to a local network.</p>
+      <p>Apple processes purchases, payments and refunds. The developer does not receive your payment card details. NasV verifies entitlements with StoreKit; use Restore Purchases with the same Apple account to restore eligible access. Offline downloads are not available on Apple TV.</p>
+      <p>Deleting the app removes its container data; Keychain storage is managed by the operating system. Photos, local folders and NAS files are not automatically removed. Some AV1 videos are decoded on device with VideoLAN dav1d (BSD 2-Clause).</p>
+      <p>If you email support, your email address and the information you choose to send are used to answer your request. Contact <a href="mailto:01057@163.com">01057@163.com</a> to request deletion of personal information in support correspondence, subject to legal retention obligations. Please include the device model, OS and app version, steps and error text, without private media or passwords.</p>
+    </section>
+
+    <section class="legal-section" id="open-source">
+      <h2>开源软件与重新链接 / Open-source and relinking</h2>
+      <p>NasV 的 Apple TV 版本使用 FFmpeg 8.0，遵循 LGPL 2.1 或后续版本。FFmpeg 的版权归其贡献者所有。应用随包提供许可证原文；以下提供对应源码、编译配置和 NasV 1.0 的重新链接对象文件。</p>
+      <ul>
+        <li><a href="open-source/ffmpeg-8.0.tar.xz">FFmpeg 8.0 对应源码（11.4 MB）</a></li>
+        <li><a href="open-source/nasv-tvos-1.0-relink.tar.gz">NasV 1.0 tvOS 重新链接材料（16.9 MB）</a></li>
+        <li><a href="open-source/README.md">构建与重新链接说明 / Build and relinking instructions</a></li>
+      </ul>
+      <p>源码 SHA-256：<code>b2751fccb6cc4c77708113cd78b561059b6fa904b24162fa0be2d60273d27b8e</code><br>重新链接包 SHA-256：<code>385bcb44c820be8a9ff0063badbbaf6967a89156869157a19667b178b84d5494</code></p>
+      <p>NasV for Apple TV uses FFmpeg under LGPL 2.1 or later. The source archive and application object files above allow relinking a modified compatible FFmpeg library with NasV 1.0. The included README identifies the source revision, toolchain and verification limits. Modification for this purpose and reverse engineering to debug those modifications are permitted; applicable open-source license rights take precedence over conflicting application restrictions. Developer signing keys, user media and NAS credentials are not included.</p>
+      <p>如无法下载，请联系技术支持获取对应材料。If a download is unavailable, contact support for the corresponding materials.</p>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Hongyu Sun · NasV</span>
+      <span>
+        <a
+          data-appstore-cta
+          href="https://apps.apple.com/app/id6812900357?pt=128952929&amp;ct=site-home&amp;mt=8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >App Store</a>
+        · <a href="#docs">Docs</a>
+        · <a href="#privacy">Privacy</a>
+        · <a href="#support">Support</a>
+        · <a href="#open-source">Open-source</a>
+      </span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var TITLES = {
+        zh: 'NasV · 家里的照片和视频，直接从电脑或 NAS 打开看',
+        en: 'NasV · NAS Photo & Video Player for iPhone, iPad, Apple TV & Mac'
+      };
+
+      function applyLang(lang, persist) {
+        var resolved = lang === 'en' ? 'en' : 'zh';
+        document.documentElement.dataset.lang = resolved;
+        document.documentElement.lang = resolved === 'en' ? 'en' : 'zh-CN';
+        document.title = TITLES[resolved];
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.dataset.setLang === resolved ? 'true' : 'false');
+        });
+        if (persist) {
+          try { localStorage.setItem('nasv_lang', resolved); } catch (e) {}
+        }
+      }
+
+      var initial = document.documentElement.dataset.lang || 'zh';
+      applyLang(initial, false);
+
+      document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.dataset.setLang, true);
+        });
+      });
+
+      // Campaign link passthrough: ?ref=xxx -> ct=site-xxx (default: ct=site-home)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var rawRef = params.get('ref');
+        if (rawRef) {
+          var clean = rawRef.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
+          if (clean) {
+            var ct = clean.indexOf('site-') === 0 ? clean : 'site-' + clean;
+            var href = 'https://apps.apple.com/app/id6812900357?pt=128952929&ct=' + encodeURIComponent(ct) + '&mt=8';
+            document.querySelectorAll('a[data-appstore-cta]').forEach(function (a) {
+              a.href = href;
+            });
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
