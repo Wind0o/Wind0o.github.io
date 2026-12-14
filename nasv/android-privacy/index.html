@@ -13,6 +13,9 @@
 <h2>Device storage and deletion</h2>
 <p>Connection details and persistent document references are encrypted locally using Android Keystore. History, favorites, ratings, playlists, settings, usage counters, cached covers, recent scan results, download tasks and offline copies are stored in app-private storage. Remove a source to clear its saved connection and associated library records. Delete downloaded copies separately. You can clear recent history and cover cache in Settings. Clearing app storage or uninstalling removes local app data including backups and offline copies. Your original files remain on the source.</p>
 <p>Choosing Save offline starts a foreground service to download the selected file. You can monitor or pause transfers in Download tasks.</p>
+<h2>Android closed beta Pro access</h2>
+<p>Starting with build 1017, eligible Play installations automatically check temporary Pro access at launch and periodically while the app is open. The app sends our trial service a one-way hash of the Android ID scoped to this app and device profile, a hash of an installation public key, the app version, a random challenge and a Google Play Integrity token over HTTPS. Google checks app licensing, app integrity and device integrity. Cloudflare processes requests for us, including network addresses needed to deliver the service. This check does not transmit your media, server addresses, file names or account passwords. It does not use the advertising ID.</p>
+<p>To prevent repeat trials after reinstallation, the service stores a keyed digest of the device hash and the first activation time. It schedules deletion seven days after the campaign closes (February 8, 2027 UTC). The service does not store the raw Android ID, integrity token or a list of your files. Temporary access lasts up to 21 days from first activation per device profile, ending no later than February 1, 2027 at 08:00 UTC. The signed local grant lasts at most 72 hours, with online verification required after a device restart. The trial never charges you. Expiry does not affect paid access or delete files. For questions or deletion requests, use the contact below.</p>
 <h2>Google Play purchases</h2>
 <p>Google Play processes purchases and manages payment details and order history under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Its billing service may process account, device, purchase and diagnostic information to deliver, verify and protect payments. NasV uses purchase status, a purchase token and signed transaction data on the device to confirm, restore or revoke Pro access. It stores entitlement status locally. Kday does not receive card details or send your purchase token to its own server. Google Play retains its own transaction records. Clearing local storage does not refund a purchase.</p>
 <h2>Contact and changes</h2>
@@ -27,6 +30,9 @@
 <h2>保存和删除</h2>
 <p>选择保存到离线文件后，NasV 启动前台服务下载你选择的文件。你可以在下载任务中查看进度和暂停传输。</p>
 <p>连接信息和持久文件引用通过 Android Keystore 在本机加密保存。历史、收藏、评分、播放列表、设置、免费用量、封面缓存、最近的扫描结果、下载任务和离线副本保存在应用私有空间。移除来源可清除对应连接和资料库记录。已保存的离线副本需单独移除。设置中可清除最近播放和封面缓存。清除应用数据或卸载会删除本地应用数据，包括备份和离线副本。来源上的原文件不受影响。</p>
+<h2>安卓封闭测试的临时 Pro 权益</h2>
+<p>从 1017 版开始，符合条件的 Play 安装版本会在启动和使用过程中自动验证临时 Pro 资格。应用通过 HTTPS 向我们的试用服务发送本应用和设备用户范围内的 Android ID 单向散列值、安装公钥的散列值、版本号、随机校验值及 Google Play Integrity 令牌。Google 核验应用许可、应用和设备完整性。Cloudflare 受托处理网络请求，包括提供服务所需的网络地址。验证不传输媒体、服务器地址、文件名或账号密码，不使用广告 ID。</p>
+<p>为避免重装反复领取，服务端仅记录对设备散列值再次加密散列得到的编号及首次激活时间，安排在活动截止七天后（2027 年 2 月 8 日 UTC）删除。服务端不保存原始 Android ID、完整性令牌或文件清单。每个设备用户首次激活后最多体验 21 天，最晚至北京时间 2027 年 2 月 1 日 16:00。本机签名授权最长离线有效 72 小时，设备重启后需联网验证。试用不扣费，到期不影响已买断的权益，也不会删除文件。如需咨询或申请删除数据，请使用下方联系方式。</p>
 <h2>Google Play 购买</h2>
 <p>Google Play 处理交易，管理支付信息和订单记录，适用 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私政策</a>。计费服务可能处理账号、设备、购买及诊断信息，用于交易、验证和支付保护。NasV 在本机使用购买状态、购买令牌和签名数据确认、恢复或撤销 Pro 权益，并在本机保存权益状态。Kday 不接收银行卡信息，也不把购买令牌上传到自己的服务器。Google Play 自行保留订单记录。清除应用数据不会触发退款。</p>
 <h2>联系与变更</h2>
