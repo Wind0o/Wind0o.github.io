@@ -4,25 +4,29 @@
 <style>body{margin:auto;max-width:720px;padding:44px 22px 96px;color:#132f3b;background:#f8fbfa;font:17px/1.7 system-ui,sans-serif}h1{line-height:1.2;letter-spacing:-.03em}h2{font-size:21px;margin:28px 0 6px}p{margin:0 0 14px}a,small{color:#006e70}hr{margin:48px 0;border:0;border-top:1px solid #bdcecb}</style>
 <main><a href="#zh">简体中文</a>
 <h1>NasV for Android<br>Privacy Policy</h1>
-<small>Kday · com.einek.nasv.player · Effective December 13, 2026</small>
+<small>Kday · com.einek.nasv.player · Effective December 14, 2026</small>
 <p>NasV is a media viewer for files on your device and servers you choose. There is no NasV sign-in, advertising or third-party analytics in this version.</p>
 <h2>Your files and servers</h2>
 <p>Android’s system picker gives NasV read access to files or folders you select. The camera is used when you scan a connection QR code. Images from the camera are processed on your device. Codes and pasted connection details may contain private credentials. Only use codes you trust.</p>
+<p>If you choose Albums and grant media access, NasV reads the photos and videos Android makes available to it, including album names, dates and thumbnails, to organize, display and play them on the device. Where supported you may limit access to selected items. Change or revoke this permission in Android settings. You can still use the system picker or connect to a server without granting library-wide access.</p>
 <p>NasV connects directly to the SMB or WebDAV server you specify. The server receives the connection information, authentication data and file requests required for that operation and may keep its own logs. Kday does not operate a media relay or receive your server credentials, QR images, media, filenames or viewing history. Use HTTPS with a valid certificate where possible. Plain HTTP on local networks is unencrypted.</p>
 <h2>Device storage and deletion</h2>
-<p>Connection details and persistent document references are encrypted locally using Android Keystore. History, favorites, ratings, playlists, settings, usage counters, cached covers and offline copies are stored in app-private storage. Remove a source to clear its saved connection and associated library records. Delete downloaded copies separately. You can clear recent history and cover cache in Settings. Clearing app storage or uninstalling removes local app data including backups and offline copies. Your original files remain on the source.</p>
+<p>Connection details and persistent document references are encrypted locally using Android Keystore. History, favorites, ratings, playlists, settings, usage counters, cached covers, recent scan results, download tasks and offline copies are stored in app-private storage. Remove a source to clear its saved connection and associated library records. Delete downloaded copies separately. You can clear recent history and cover cache in Settings. Clearing app storage or uninstalling removes local app data including backups and offline copies. Your original files remain on the source.</p>
+<p>Choosing Save offline starts a foreground service to download the selected file. You can monitor or pause transfers in Download tasks.</p>
 <h2>Google Play purchases</h2>
 <p>Google Play processes purchases and manages payment details and order history under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Its billing service may process account, device, purchase and diagnostic information to deliver, verify and protect payments. NasV uses purchase status, a purchase token and signed transaction data on the device to confirm, restore or revoke Pro access. It stores entitlement status locally. Kday does not receive card details or send your purchase token to its own server. Google Play retains its own transaction records. Clearing local storage does not refund a purchase.</p>
 <h2>Contact and changes</h2>
 <p>Contact Kday at <a href="mailto:01057@163.com">01057@163.com</a> for privacy questions or deletion requests. If you contact us, we use your email address and information you send to resolve your request. We delete support correspondence when it is no longer needed unless retention is required by law. Never send passwords or private media. We do not sell personal data. Changes will be posted here with a new effective date.</p>
 <hr><section id="zh" lang="zh-Hans"><a href="#">English</a><h1>NasV 安卓版隐私政策</h1>
-<small>Kday · com.einek.nasv.player · 2026 年 12 月 13 日生效</small>
+<small>Kday · com.einek.nasv.player · 2026 年 12 月 14 日生效</small>
 <p>NasV 用于浏览本机及你指定的服务器上的媒体。此版本无需注册 NasV 账号，无广告，未接入第三方统计。</p>
 <h2>文件与网络连接</h2>
+<p>在“相册”页授权后，NasV 通过 Android 媒体库读取你允许访问的照片和视频，包括相册名称、日期和封面，并在本机分组、展示和播放。支持部分授权的系统可只开放选中的项目。可在系统设置中更改或撤销授权。无需授权整个相册也可使用系统选择器或连接服务器。</p>
 <p>NasV 使用 Android 系统选择器读取你授权的文件或文件夹。仅在扫码连接时使用相机，扫码画面在本机处理。共享码和粘贴的连接信息可能含有凭据，请只使用可信来源。</p>
 <p>设备直连你指定的 SMB 或 WebDAV 服务器。该服务器会接收连接、认证与文件请求所需的信息，可能自行保存日志。Kday 不提供媒体中转，不接收你的服务器密码、扫码画面、媒体、文件名或观看历史。建议优先使用有效证书的 HTTPS。局域网 HTTP 连接不加密。</p>
 <h2>保存和删除</h2>
-<p>连接信息和持久文件引用通过 Android Keystore 在本机加密保存。历史、收藏、评分、播放列表、设置、免费用量、封面缓存和离线副本保存在应用私有空间。移除来源可清除对应连接和资料库记录。已保存的离线副本需单独移除。设置中可清除最近播放和封面缓存。清除应用数据或卸载会删除本地应用数据，包括备份和离线副本。来源上的原文件不受影响。</p>
+<p>选择保存到离线文件后，NasV 启动前台服务下载你选择的文件。你可以在下载任务中查看进度和暂停传输。</p>
+<p>连接信息和持久文件引用通过 Android Keystore 在本机加密保存。历史、收藏、评分、播放列表、设置、免费用量、封面缓存、最近的扫描结果、下载任务和离线副本保存在应用私有空间。移除来源可清除对应连接和资料库记录。已保存的离线副本需单独移除。设置中可清除最近播放和封面缓存。清除应用数据或卸载会删除本地应用数据，包括备份和离线副本。来源上的原文件不受影响。</p>
 <h2>Google Play 购买</h2>
 <p>Google Play 处理交易，管理支付信息和订单记录，适用 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私政策</a>。计费服务可能处理账号、设备、购买及诊断信息，用于交易、验证和支付保护。NasV 在本机使用购买状态、购买令牌和签名数据确认、恢复或撤销 Pro 权益，并在本机保存权益状态。Kday 不接收银行卡信息，也不把购买令牌上传到自己的服务器。Google Play 自行保留订单记录。清除应用数据不会触发退款。</p>
 <h2>联系与变更</h2>
