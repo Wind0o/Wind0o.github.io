@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>NasV for Android · Offline download</title>
+<style>body{font:17px/1.55 system-ui;color:#163136;margin:30px auto;padding:0 20px;max-width:690px}video{width:min(100%,340px);display:block;margin:20px auto;background:#101415}h1{font-size:25px}a{color:#077066}li{margin:8px 0}</style>
+<main><h1>NasV for Android · Saving a video offline</h1>
+<p>This demonstration uses sample media on a WebDAV server. The user explicitly requests one file and can monitor the transfer in the app.</p>
+<video playsinline controls preload="metadata" src="offline-1016.mp4" aria-label="Downloading a selected video from WebDAV in NasV"></video>
+<p><a href="offline-1016.mp4">Open the MP4 recording</a></p>
+<ol><li>Long press a video in the remote folder.</li><li>Choose <b>Save</b> in the <b>Save offline?</b> dialog. This starts a data sync foreground service.</li><li>Go to <b>Settings → Storage → Download tasks</b> to see progress, pause or cancel. The recording shows the download finishing.</li></ol>
+<p>The transfer can continue while the user leaves the folder. Stopping it early would leave the selected video unavailable for offline playback. The service stops once queued tasks are finished.</p>
+</main></html>
