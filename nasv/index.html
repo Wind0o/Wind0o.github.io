@@ -173,6 +173,7 @@
     html {
       scroll-behavior: smooth;
       scroll-padding-top: 76px;
+      scroll-padding-top: max(76px, var(--nav-height, 76px));
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -605,6 +606,12 @@
       .compare-table th,
       .compare-table td {
         display: block;
+        box-sizing: border-box;
+        width: 100%;
+      }
+
+      .compare-table caption {
+        display: block;
         width: 100%;
       }
 
@@ -627,6 +634,7 @@
 
       .compare-table tbody td {
         display: flex;
+        width: 100%;
         justify-content: space-between;
         align-items: center;
         gap: 12px;
@@ -1022,7 +1030,7 @@
         <a
           class="btn btn-primary"
           data-appstore-cta
-          href="https://apps.apple.com/app/id6812900357?pt=128952929&amp;ct=site-home&amp;mt=8"
+          href="https://nasv.keine.cc/download?lang=zh&amp;ref=home"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -1039,8 +1047,8 @@
       </div>
 
       <p class="hero-meta">
-        <span class="i18n-zh">线上版本：iPhone / iPad / Apple TV 2.0.2 · Mac 1.8.2 ｜ 浏览目录与完整播放单个文件免费，无广告</span>
-        <span class="i18n-en">Live versions: iPhone / iPad / Apple TV 2.0.2 · Mac 1.8.2 · Free browsing &amp; full single-file playback · No ads</span>
+        <span class="i18n-zh">浏览、标准播放和手动切换免费。<a href="https://nasv.keine.cc/">查看连接与播放教程 →</a></span>
+        <span class="i18n-en">Browse, use standard playback and switch items manually for free. <a href="https://nasv.keine.cc/en/">Read the setup guides →</a></span>
       </p>
     </section>
 
@@ -1131,8 +1139,8 @@
           <span class="i18n-en">Free vs. NasV Pro</span>
         </h2>
         <p>
-          <span class="i18n-zh">先用自己的 NAS 或电脑目录完整试播，确认好用再决定是否升级。没有试看时长套路，也没有广告。</span>
-          <span class="i18n-en">Test with your own NAS or shared folders first. Complete single-file playback is free with no time limits and no ads.</span>
+          <span class="i18n-zh">选一个文件夹，先试试照片和视频能否接着播。免费版每次可连播前 1,000 项，包含子文件夹。</span>
+          <span class="i18n-en">Try a folder of photos and videos. Free playback includes the first 1,000 items per session, including items in subfolders.</span>
         </p>
       </div>
 
@@ -1140,8 +1148,8 @@
         <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="pricing-table-caption">
           <table class="compare-table">
             <caption id="pricing-table-caption">
-              <span class="i18n-zh">功能权益对照表（iPhone · iPad · Apple TV · Mac）</span>
-              <span class="i18n-en">Feature comparison across iPhone, iPad, Apple TV, and Mac</span>
+              <span class="i18n-zh">以下为 iPhone、iPad 和 Apple TV 版 3.8.0 的权益。Mac 请查看本机会员页。</span>
+              <span class="i18n-en">For iPhone, iPad and Apple TV running NasV 3.8.0. On Mac, check the membership screen in the app.</span>
             </caption>
             <thead>
               <tr>
@@ -1153,8 +1161,8 @@
             <tbody>
               <tr>
                 <th scope="row">
-                  <span class="i18n-zh">添加来源（系统相册、本机文件夹、SMB、WebDAV）</span>
-                  <span class="i18n-en">Add sources (Photos library, Files, SMB, WebDAV)</span>
+                  <span class="i18n-zh">添加来源（按设备支持系统相册、本机文件夹、SMB 或 WebDAV）</span>
+                  <span class="i18n-en">Add sources supported on your device, including Photos, local folders, SMB or WebDAV</span>
                 </th>
                 <td><span class="cell-yes">✓</span></td>
                 <td><span class="cell-yes">✓</span></td>
@@ -1169,8 +1177,8 @@
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="i18n-zh">完整播放单个照片或视频（无时长限制）</span>
-                  <span class="i18n-en">Full playback of any single file (no time limit)</span>
+                  <span class="i18n-zh">查看照片和使用标准解码播放视频</span>
+                  <span class="i18n-en">View photos and play videos with standard decoding</span>
                 </th>
                 <td><span class="cell-yes">✓</span></td>
                 <td><span class="cell-yes">✓</span></td>
@@ -1185,26 +1193,26 @@
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="i18n-zh">照片轮播与视频连播</span>
-                  <span class="i18n-en">Automatic photo and video playback</span>
+                  <span class="i18n-zh">文件夹连播，含子目录</span>
+                  <span class="i18n-en">Play through a folder, including subfolders</span>
                 </th>
-                <td>—</td>
+                <td><span class="i18n-zh">每次前 1,000 项</span><span class="i18n-en">First 1,000 per session</span></td>
                 <td><span class="cell-yes">✓</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="i18n-zh">扫描 NAS 子文件夹</span>
-                  <span class="i18n-en">Scan NAS subfolders</span>
+                  <span class="i18n-zh">超大库继续扫描</span>
+                  <span class="i18n-en">Continue scanning large libraries</span>
                 </th>
-                <td>—</td>
+                <td><span class="i18n-zh">有累计体验额度</span><span class="i18n-en">Limited trial uses</span></td>
                 <td><span class="cell-yes">✓</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="i18n-zh">下载到本机（iPhone、iPad、Mac）</span>
-                  <span class="i18n-en">Download for offline viewing (iPhone, iPad, Mac)</span>
+                  <span class="i18n-zh">下载到本机（iPhone 和 iPad 可用，Apple TV 不支持）</span>
+                  <span class="i18n-en">Offline downloads on iPhone and iPad. Unavailable on Apple TV.</span>
                 </th>
-                <td>—</td>
+                <td><span class="i18n-zh">有累计体验额度</span><span class="i18n-en">Limited trial uses</span></td>
                 <td>
                   <span class="cell-yes">✓</span>
                   <span class="cell-note">
@@ -1213,18 +1221,23 @@
                   </span>
                 </td>
               </tr>
+              <tr>
+                <th scope="row"><span class="i18n-zh">增强解码、相框等高级功能（依设备而定）</span><span class="i18n-en">Enhanced decoding and photo frame mode on supported devices</span></th>
+                <td><span class="i18n-zh">有累计体验额度</span><span class="i18n-en">Limited trial uses</span></td>
+                <td><span class="cell-yes">✓</span></td>
+              </tr>
             </tbody>
           </table>
         </div>
 
         <div class="price-bar">
           <div class="price-figures">
-            <span class="i18n-zh">Pro 参考价：国区 ¥5/月 · ¥20/年 · ¥38 永久买断 ｜ 美区 $0.99/mo · $2.99/yr · $4.99 lifetime</span>
-            <span class="i18n-en">Pro Reference Pricing: US $0.99/mo · $2.99/yr · $4.99 lifetime (one-time) · CN ¥5/mo · ¥20/yr · ¥38 lifetime</span>
+            <span class="i18n-zh">NasV Pro 可按月或按年订阅，订阅自动续期。永久解锁只需购买一次。</span>
+            <span class="i18n-en">Monthly and yearly Pro subscriptions renew automatically. Lifetime access is a one-time purchase.</span>
           </div>
           <div class="price-note">
-            <span class="i18n-zh">最终币种与价格以 App Store 实际显示为准；同一 Apple 账户可跨端恢复购买。</span>
-            <span class="i18n-en">App Store displays final local pricing. Restore Purchases works across devices on the same Apple Account.</span>
+            <span class="i18n-zh">符合条件的 Apple 账户可免费领取一次 30 天 Pro，到期自动结束，不续费、不扣款。各项体验余额见会员页。价格和币种以当地 App Store 确认页为准。可用同一 Apple 账户恢复有效购买。</span>
+            <span class="i18n-en">Eligible Apple Accounts can claim 30 days of Pro once for free. It ends without renewal or charge. Check the app for remaining uses. The local App Store shows the price and currency before purchase. Restore eligible purchases with the same Apple Account.</span>
           </div>
         </div>
 
@@ -1336,8 +1349,8 @@
           <span class="step-num">3</span>
           <h3><span class="i18n-zh">免费试播并选择观看模式</span><span class="i18n-en">Verify Playback &amp; Pick a Mode</span></h3>
           <p>
-            <span class="i18n-zh">免费浏览目录、查看照片、完整播放单个视频，并手动切换照片和视频。Pro 可按设定间隔轮播照片、在视频播完后自动播放下一项、一次列出 NAS 多层子文件夹的媒体，并在 iPhone、iPad 或 Mac 上保存离线副本。</span>
-            <span class="i18n-en">Browse folders, view photos, play individual videos in full, and move between items manually for free. Pro advances photos on a timer and videos when they finish, lists media in nested NAS folders, and saves offline copies on iPhone, iPad, and Mac.</span>
+            <span class="i18n-zh">在 iPhone、iPad 或 Apple TV 版 3.8.0，先免费浏览、标准播放或手动切换，再试文件夹连播。每次前 1,000 项免费，包含子目录。超大库继续扫描等功能有累计体验额度。Apple TV 不支持离线下载。Mac 的可用功能与额度见本机会员页。</span>
+            <span class="i18n-en">On iPhone, iPad and Apple TV with NasV 3.8.0, browse, use standard playback and switch items manually for free. Each session includes the first 1,000 items across a folder and its subfolders. Some features, including further scanning of large libraries, have limited trial uses. Apple TV has no offline downloads. Check the membership screen on Mac for details.</span>
           </p>
         </article>
       </div>
@@ -1405,7 +1418,7 @@
 
     <section class="legal-section" id="privacy">
       <h2>隐私政策</h2>
-      <p class="muted">更新日期：2026 年 12 月 19 日</p>
+      <p class="muted">更新日期：2026 年 12 月 29 日</p>
       <h3>本机数据</h3>
       <p>NasV 无需注册账号，不包含广告、跟踪或第三方分析服务。收藏、播放进度、NAS 地址和设置保存在设备的应用数据中，不发送到开发者服务器。</p>
       <h3>照片、文件与隐私锁</h3>
@@ -1419,7 +1432,7 @@
       <h3>缓存、离线与诊断</h3>
       <p>缩略图、目录快照和你主动保存的离线副本留在本机应用容器。播放诊断日志只写在本机 Documents，不会上传。正式版设置不提供开发者诊断入口。</p>
       <h3>购买与恢复</h3>
-      <p>浏览、查看照片、完整播放单个视频和手动切换均免费。NasV Pro 支持照片轮播、视频连播、扫描 NAS 子文件夹，以及在 iPhone、iPad 和 Mac 下载到本机离线观看。包月与包年自动续期，永久解锁为一次购买；免费领取的 1 个月 Pro 是价格为 0 的一次性商品，每个 Apple 账户限领一次，到期自动结束，不自动续费、不扣款；具体价格与确认信息以 App Store 为准。购买、付款与退款由 Apple 处理，开发者不获取你的付款卡资料。应用使用 StoreKit 验证购买权益；可通过“恢复购买”找回同一 Apple 账户的有效购买。Apple TV 不提供离线下载。</p>
+      <p>浏览、标准播放和手动切换免费。iPhone、iPad 和 Apple TV 版 3.8.0 每次免费连播前 1,000 项，包含子目录。部分高级功能有累计体验额度。Mac 请查看本机会员页。包月与包年订阅自动续期，永久解锁为一次购买。符合条件的 Apple 账户可免费领取一次 30 天 Pro，到期自动结束，不续费、不扣款。具体价格与确认信息以当地 App Store 为准。购买、付款与退款由 Apple 处理，开发者不获取你的付款卡资料。应用使用 StoreKit 验证购买权益。可通过“恢复购买”找回同一 Apple 账户的有效购买。Apple TV 不提供离线下载。</p>
       <h3>保留与删除</h3>
       <p>删除本应用会移除应用容器中的设置、缓存和离线副本。系统相册、本机文件夹、NAS 上的文件不会因此删除。钥匙串条目由系统管理。</p>
       <h3>开源解码</h3>
@@ -1445,8 +1458,8 @@
 
     <section class="legal-section" id="english">
       <h2>Privacy Policy &amp; Support</h2>
-      <p class="muted">Updated: December 19, 2026</p>
-      <p>NasV is a local-first slideshow player for photos and videos on iPhone, iPad, Apple TV and compatible Apple silicon Macs, including folders you choose and WebDAV / SMB NAS libraries. Browsing, viewing photos, full single-video playback, and manual navigation are free. NasV Pro includes automatic photo and video playback, NAS subfolder scanning, and offline downloads on iPhone, iPad, and Mac. Monthly and yearly subscriptions renew automatically; lifetime access is a one-time purchase. The free 1-month Pro is a one-time item priced at zero, limited to one claim per Apple account; it ends on its own and never renews or charges. Prices and purchase confirmation are provided by the App Store. No account, ads, tracking or third-party analytics are included. Favorites, playback progress, NAS addresses and preferences stay in the app's device storage and are not sent to developer servers.</p>
+      <p class="muted">Updated December 29, 2026</p>
+      <p>NasV is a local-first slideshow player for photos and videos on iPhone, iPad, Apple TV and compatible Apple silicon Macs, including folders you choose and WebDAV / SMB NAS libraries. Browsing, standard playback and manual navigation are free. On iPhone, iPad and Apple TV with NasV 3.8.0, each session includes the first 1,000 items across a folder and its subfolders. Some advanced features have limited trial uses. On Mac, check the membership screen for details. Monthly and yearly subscriptions renew automatically. Lifetime access is a one-time purchase. Eligible Apple Accounts can claim 30 days of Pro once for free. It ends without renewal or charge. The local App Store confirms pricing. No account, ads, tracking or third-party analytics are included. Favorites, playback progress, NAS addresses and preferences stay in the app's device storage and are not sent to developer servers.</p>
       <p>Photos access is limited to the scope you authorize. NasV may create local thumbnails, playback caches and offline copies you choose to download. For authorized media stored only in iCloud, the system Photos service may download the media from your iCloud account. Folders are accessed after you pick them in the system file picker. Face ID / Touch ID, if enabled, is used only to unlock the app on device. WebDAV / SMB credentials are stored in the system Keychain. Media transferred to or from the server you choose goes directly between your device and that server, and is not limited to a local network.</p>
       <p>Online subtitles: when a video has no usable subtitles, NasV by default looks them up on subtitle sites (Xunlei, Shooter, Gestdown, OpenSubtitles, Assrt). You can also search manually or turn automatic search off in subtitle settings. A lookup sends the video file name, or the title, year, season and episode taken from it, to those sites; Shooter also receives a digest computed from the file content, which cannot be turned back into picture or sound. Subtitles download straight from those sites to your device, not through developer servers, and each site handles requests under its own privacy policy. Local network sync sends data directly between your own devices on the same local network, never through developer servers or the cloud; an optional sync password adds another layer of encryption.</p>
       <p>Apple processes purchases, payments and refunds. The developer does not receive your payment card details. NasV verifies entitlements with StoreKit; use Restore Purchases with the same Apple account to restore eligible access. Offline downloads are not available on Apple TV.</p>
@@ -1472,7 +1485,7 @@
       <span>
         <a
           data-appstore-cta
-          href="https://apps.apple.com/app/id6812900357?pt=128952929&amp;ct=site-home&amp;mt=8"
+          href="https://nasv.keine.cc/download?lang=zh&amp;ref=home"
           target="_blank"
           rel="noopener noreferrer"
         >App Store</a>
@@ -1487,6 +1500,31 @@
 
   <script>
     (function () {
+      if (typeof ResizeObserver !== 'undefined') {
+        var topbar = document.querySelector('.site-header');
+        if (topbar) new ResizeObserver(function () {
+          document.documentElement.style.setProperty('--nav-height', (topbar.offsetHeight + 12) + 'px');
+        }).observe(topbar);
+      }
+      function updateLinks(lang) {
+        var source = 'home';
+        try {
+          var entries = new URLSearchParams(window.location.search).getAll('ref');
+          if (entries.length === 1 && /^(site-)?[a-z0-9_-]{1,32}$/i.test(entries[0])) {
+            source = entries[0].toLowerCase().replace(/^site-/, '') || 'home';
+          }
+        } catch (e) {}
+        var pilot = ['nv27x', 'nv27guide', 'nv27press', 'nv27v2'].indexOf(source) !== -1;
+        var href = pilot || source === 'home'
+          ? 'https://nasv.keine.cc/download?lang=' + lang + '&ref=' + source
+          : 'https://apps.apple.com/app/id6812900357?pt=128952929&ct=site-' + encodeURIComponent(source) + '&mt=8';
+        document.querySelectorAll('a[data-appstore-cta]').forEach(function (a) { a.href = href; });
+        document.querySelectorAll('.hero-meta a').forEach(function (a) {
+          var path = a.closest('.i18n-en') ? '/en/' : '/';
+          a.href = 'https://nasv.keine.cc' + path + (pilot ? '?ref=' + source : '');
+        });
+      }
+
       var TITLES = {
         zh: 'NasV · 家里的照片和视频，直接从电脑或 NAS 打开看',
         en: 'NasV · NAS Photo & Video Player for iPhone, iPad, Apple TV & Mac'
@@ -1497,6 +1535,7 @@
         document.documentElement.dataset.lang = resolved;
         document.documentElement.lang = resolved === 'en' ? 'en' : 'zh-CN';
         document.title = TITLES[resolved];
+        updateLinks(resolved);
         document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
           btn.setAttribute('aria-pressed', btn.dataset.setLang === resolved ? 'true' : 'false');
         });
@@ -1514,21 +1553,6 @@
         });
       });
 
-      // Campaign link passthrough: ?ref=xxx -> ct=site-xxx (default: ct=site-home)
-      try {
-        var params = new URLSearchParams(window.location.search);
-        var rawRef = params.get('ref');
-        if (rawRef) {
-          var clean = rawRef.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
-          if (clean) {
-            var ct = clean.indexOf('site-') === 0 ? clean : 'site-' + clean;
-            var href = 'https://apps.apple.com/app/id6812900357?pt=128952929&ct=' + encodeURIComponent(ct) + '&mt=8';
-            document.querySelectorAll('a[data-appstore-cta]').forEach(function (a) {
-              a.href = href;
-            });
-          }
-        }
-      } catch (e) {}
     })();
   </script>
 </body>
